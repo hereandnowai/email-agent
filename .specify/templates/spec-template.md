@@ -113,3 +113,14 @@
 - **SC-002**: [Measurable metric, e.g., "System handles 1000 concurrent users without degradation"]
 - **SC-003**: [User satisfaction metric, e.g., "90% of users successfully complete primary task on first attempt"]
 - **SC-004**: [Business metric, e.g., "Reduce support tickets related to [X] by 50%"]
+
+## Constitution Compliance *(mandatory)*
+
+Every feature spec MUST include a short section demonstrating compliance with the project Constitution (`.specify/memory/constitution.md`). At minimum the spec MUST state:
+
+- How the feature meets **Code Quality** expectations (linting/static analysis, public API docs).
+- The **Testing** strategy: required unit/contract/integration tests, acceptance tests, and any coverage targets.
+- **User Experience** considerations: design system references, accessibility notes, and localization needs if applicable.
+- **Performance & Observability** targets: measurable goals (latency, throughput, memory), any benchmarks to be run, and required metrics/logs to instrument.
+
+If any of these items are intentionally deferred, the spec MUST list mitigations and a timeline for compliance.

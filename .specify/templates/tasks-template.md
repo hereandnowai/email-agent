@@ -52,6 +52,13 @@ description: "Task list template for feature implementation"
 - [ ] T002 Initialize [language] project with [framework] dependencies
 - [ ] T003 [P] Configure linting and formatting tools
 
+**Constitution Compliance**: Tasks MUST reference the Constitution gates where applicable. At minimum, include tasks for:
+
+- Verifying lint/static analysis passes (**Code Quality**)
+- Adding unit and contract tests and CI integration (**Testing Standards**)
+- Implementing UX acceptance checks for user-facing tasks (**User Experience Consistency**)
+- Adding lightweight performance smoke-tests or benchmarks for performance-sensitive changes (**Performance & Resource Requirements**)
+
 ---
 
 ## Phase 2: Foundational (Blocking Prerequisites)
@@ -68,6 +75,8 @@ Examples of foundational tasks (adjust based on your project):
 - [ ] T007 Create base models/entities that all stories depend on
 - [ ] T008 Configure error handling and logging infrastructure
 - [ ] T009 Setup environment configuration management
+
+**Testing Gate**: Foundational phase MUST include baseline tests and CI config that enforces the Constitution's testing and quality gates.
 
 **Checkpoint**: Foundation ready - user story implementation can now begin in parallel
 

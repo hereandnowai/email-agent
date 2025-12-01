@@ -30,8 +30,16 @@
 ## Constitution Check
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
+*GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+Constitution compliance gates (enforced from `.specify/memory/constitution.md`):
+
+- **Code Quality**: Linting and static analysis pass; public APIs documented.
+- **Testing Standards**: Unit tests and contract/integration tests present for the feature; test-first preferred.
+- **User Experience Consistency**: UX acceptance criteria and accessibility considerations documented for user-facing changes.
+- **Performance & Observability**: Measurable performance goals and basic observability/metrics plan included for production-impacting features.
+
+Ensure the plan includes artifacts demonstrating each gate (lint config, test plan, UX checklist, performance budget). Re-check these gates in Phase 1 design and before opening implementation tasks.
 
 ## Project Structure
 
